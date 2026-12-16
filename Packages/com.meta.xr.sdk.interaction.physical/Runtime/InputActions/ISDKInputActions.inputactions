@@ -1,0 +1,763 @@
+{
+    "version": 1,
+    "name": "ISDKInputActions",
+    "maps": [
+        {
+            "name": "LeftHand",
+            "id": "d0f8d801-45cd-4805-a660-5c9618dcaf56",
+            "actions": [
+                {
+                    "name": "DevicePosition",
+                    "type": "Value",
+                    "id": "3d665c0c-63a5-45ab-897b-acaf766ae694",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "DeviceRotation",
+                    "type": "Value",
+                    "id": "283f1834-8df2-4171-a9e6-a51c5fee026f",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "DeviceTrackingState",
+                    "type": "Value",
+                    "id": "b4121633-8392-4076-a1ca-74b2d4a079ee",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerPosition",
+                    "type": "Value",
+                    "id": "9b51d8a8-a510-4d5e-a20f-93d6d8c3a946",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerRotation",
+                    "type": "Value",
+                    "id": "1df57367-40f4-4010-b40c-f4a09c3427d1",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerTrackingState",
+                    "type": "Value",
+                    "id": "a3b63ebb-90c6-4f97-ad8b-4f3e05dd76d1",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PrimaryButtonPress",
+                    "type": "Button",
+                    "id": "d043fad6-dbf9-45c3-a022-8ffb06922da2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "GripButtonPress",
+                    "type": "Button",
+                    "id": "510c3076-a693-4bb0-aedc-a44ee2d45def",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Joystick",
+                    "type": "Value",
+                    "id": "0d9a66c3-719f-40c6-a2b1-a4a142d0a47f",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "MicrogestureSwipeLeft",
+                    "type": "Button",
+                    "id": "dae9e1e4-68b3-474b-a23f-205aa3c7b5c8",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeRight",
+                    "type": "Button",
+                    "id": "c2a0b899-a407-43b6-8445-7c391ff4ee08",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeForward",
+                    "type": "Button",
+                    "id": "7e22b488-2e71-4e62-98d3-cf7b593bc172",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeBackward",
+                    "type": "Button",
+                    "id": "094c73a2-9804-4441-9c69-34f57d1d8b20",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureTapThumb",
+                    "type": "Button",
+                    "id": "487cd6f9-91ef-4cb8-8b10-73e563ce7a35",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "6096b299-8c1e-407c-babe-192e96dc23c3",
+                    "path": "<MetaAimHand>{LeftHand}/indexPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PrimaryButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d7230045-264f-4757-b786-8eb761864713",
+                    "path": "<XRController>{LeftHand}/triggerPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PrimaryButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f416ae42-680d-4d08-9566-2614fa0e6970",
+                    "path": "<XRController>{LeftHand}/pointerPosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerPosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "daac802e-a61e-48dd-8f90-acfae6b54cd3",
+                    "path": "<XRController>{LeftHand}/pointerRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "100fda65-4752-4bfd-97ea-47d3b0cfdce9",
+                    "path": "<MetaAimHand>{LeftHand}/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9a704638-428d-44be-a5c9-0eea34458be5",
+                    "path": "<OculusTouchController>{LeftHand}/pointer/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a5539c98-16f7-4a75-8ca8-820051e7ba38",
+                    "path": "<XRController>{LeftHand}/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DeviceTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e686c58a-c2e9-4527-ba33-8b86a921c8fc",
+                    "path": "<XRController>{LeftHand}/devicePosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DevicePosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7bc4f939-491a-46ed-a40b-bce20b245dc7",
+                    "path": "<XRController>{LeftHand}/deviceRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DeviceRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "34f86c7f-601e-4643-8db9-4c351ebec218",
+                    "path": "<XRController>{LeftHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "GripButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cde104e3-ede9-48ec-b4de-776790c7efc0",
+                    "path": "<XRController>{LeftHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Joystick",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2a7e5b18-14c0-486b-9bb3-7e64fd69a101",
+                    "path": "<HandInteraction>{LeftHand}/swipeLeft",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeLeft",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "db4a87ef-80dc-4e29-84fe-64a38b728951",
+                    "path": "<HandInteraction>{LeftHand}/swipeRight",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3ed97290-11f3-42bb-80c1-821bce2047e3",
+                    "path": "<HandInteraction>{LeftHand}/swipeForward",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeForward",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5b58ab90-1c40-47d6-8db8-b567c20d6af1",
+                    "path": "<HandInteraction>{LeftHand}/swipeBackward",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeBackward",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0fbd6097-b01c-4cf6-89b7-032868c69451",
+                    "path": "<HandInteraction>{LeftHand}/tapThumb",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureTapThumb",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "RightHand",
+            "id": "02f39438-94fd-4e3c-ac7a-ab450bcad75b",
+            "actions": [
+                {
+                    "name": "DevicePosition",
+                    "type": "Value",
+                    "id": "1b5a2c41-ac50-4a65-94ba-4235af45054a",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "DeviceRotation",
+                    "type": "Value",
+                    "id": "22626bd0-c297-4767-a9e3-452ce6ae6c4b",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "DeviceTrackingState",
+                    "type": "Value",
+                    "id": "1f5141fb-faa8-42d6-86b8-3d14e69d8643",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerPosition",
+                    "type": "Value",
+                    "id": "de4c3993-f1bd-417b-8cff-6ebd596a7ce9",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerRotation",
+                    "type": "Value",
+                    "id": "b1468950-5b6c-4841-8864-7978eb895aa4",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PointerTrackingState",
+                    "type": "Value",
+                    "id": "6f1f0422-f187-4aaf-9c26-182aed0f1c44",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PrimaryButtonPress",
+                    "type": "Button",
+                    "id": "f73fdc81-390f-4b51-b503-c315bc9cb38f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "GripButtonPress",
+                    "type": "Button",
+                    "id": "0f97e126-3a13-49f4-88ca-cefe9e9731b4",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Joystick",
+                    "type": "Value",
+                    "id": "2e6a4f61-5020-4aab-800d-e40d99dfa30b",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "MicrogestureSwipeLeft",
+                    "type": "Button",
+                    "id": "d3a0ad5e-fc39-4635-a20b-f271ef98e651",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeRight",
+                    "type": "Button",
+                    "id": "5f2082b3-74e6-41ea-b287-61ec9934d468",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeForward",
+                    "type": "Button",
+                    "id": "9cc6a4ef-38c1-4ed5-a935-8a71852641b0",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureSwipeBackward",
+                    "type": "Button",
+                    "id": "f7a2b319-3ae8-471d-b46c-a63054a598fa",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "MicrogestureTapThumb",
+                    "type": "Button",
+                    "id": "028ab9e6-12fb-4e84-918e-df3502c4da76",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "b9fedd8a-7425-451c-b5b5-ce0823a6342f",
+                    "path": "<MetaAimHand>{RightHand}/indexPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PrimaryButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2cc31909-0081-4a0f-9856-1cc209e88808",
+                    "path": "<XRController>{RightHand}/triggerPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PrimaryButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0d5a1fcf-6881-456b-9227-8488846c9073",
+                    "path": "<XRController>{RightHand}/pointerPosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerPosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "61ee70e3-34cf-4158-86ce-e7444b3d9fda",
+                    "path": "<XRController>{RightHand}/pointerRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "92f09446-81f0-42a2-8836-a52e44018ccc",
+                    "path": "<MetaAimHand>{RightHand}/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7483f0eb-2d81-4e90-8959-9da83b17a3d9",
+                    "path": "<OculusTouchController>{RightHand}/pointer/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PointerTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "178d1e4f-aa57-4a4b-9206-1144b721d401",
+                    "path": "<XRController>{RightHand}/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DeviceTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ab79b4ec-0ad9-461c-ba5f-d1ae5d168396",
+                    "path": "<XRController>{RightHand}/devicePosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DevicePosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "42256030-bad8-4d5b-a272-cd91b72958f1",
+                    "path": "<XRController>{RightHand}/deviceRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DeviceRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "34c50761-383e-43eb-b430-47816b53bde0",
+                    "path": "<XRController>{RightHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "GripButtonPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8482da3e-979c-4309-bc44-340ef80af394",
+                    "path": "<XRController>{RightHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Joystick",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9f3cfa80-0b98-48ac-bb23-616042b834da",
+                    "path": "<HandInteraction>{RightHand}/swipeLeft",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeLeft",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4c86e57c-846f-46e8-ae17-bb6348ca907f",
+                    "path": "<HandInteraction>{RightHand}/swipeRight",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c8cb4fa6-67a0-43c9-80b1-e4af7952da66",
+                    "path": "<HandInteraction>{RightHand}/swipeForward",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeForward",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e37320a4-e5a2-4ffb-94c9-0348d92e8a50",
+                    "path": "<HandInteraction>{RightHand}/swipeBackward",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureSwipeBackward",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "79cc287a-3e60-41e4-bdbb-169a572f2538",
+                    "path": "<HandInteraction>{RightHand}/tapThumb",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MicrogestureTapThumb",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Eyes",
+            "id": "9e0747c9-8525-46bc-bced-223abd6efe7c",
+            "actions": [
+                {
+                    "name": "EyePosition",
+                    "type": "Value",
+                    "id": "88a884a3-6b59-4520-a1dd-fd442c2ffa01",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "EyeRotation",
+                    "type": "Value",
+                    "id": "1a57c403-310a-43ec-96b0-f8b4c04960de",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "EyeTrackingState",
+                    "type": "Value",
+                    "id": "2a4d699e-98f4-4295-adc3-4cff4ccb566f",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "477ffaf5-51c2-4629-b32e-82055a7e91b8",
+                    "path": "<EyeGaze>/pose/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "EyePosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7856c0a6-3184-442c-b7b9-37ecad7ccf30",
+                    "path": "<EyeGaze>/pose/rotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "EyeRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7108bc35-386b-4077-a598-6001af6aa6c3",
+                    "path": "<EyeGaze>/pose/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "EyeTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "HMD",
+            "id": "4fea3a44-be91-4de1-a7e6-ea8e159e4177",
+            "actions": [
+                {
+                    "name": "HMDPosition",
+                    "type": "Value",
+                    "id": "6de25ce1-eb9f-4932-9567-1b51f6d0d5a8",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "HMDRotation",
+                    "type": "Value",
+                    "id": "2a96be5a-7f62-4d8c-a316-8e72f2ccf132",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "HMDTrackingState",
+                    "type": "Value",
+                    "id": "77e2b459-6540-4c02-9f59-fd65331d948a",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "887ef9da-f0b7-495f-b53a-7141ee877f18",
+                    "path": "<XRHMD>/centerEyePosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "HMDPosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8ec14ee3-a867-4300-abfa-1d49b6e346ee",
+                    "path": "<XRHMD>/centerEyeRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "HMDRotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6be1bcd0-a93d-401d-ab98-c0457c6581c4",
+                    "path": "<XRHMD>/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "HMDTrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

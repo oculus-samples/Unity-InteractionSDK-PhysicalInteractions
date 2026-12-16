@@ -1,0 +1,27 @@
+{
+    "name": "Meta.XR.Interaction.OpenXR",
+    "rootNamespace": "Meta.XR.Interaction.OpenXR",
+    "references": [
+        "Meta.XR.Interaction",
+        "Oculus.Interaction",
+        "Unity.InputSystem",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Hands",
+        "Unity.XR.Management"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.hands",
+            "expression": "",
+            "define": "USE_XR_HANDS"
+        }
+    ],
+    "noEngineReferences": false
+}

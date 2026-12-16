@@ -1,0 +1,25 @@
+{
+    "name": "Meta.XR.Interaction.AdapterLayer.SpecularUI",
+    "rootNamespace": "Meta.XR.Interaction.Adapters.SpecularUI",
+    "references": [
+        "Meta.XR.Interaction",
+        "Oculus.Interaction",
+        "GUID:141a7ee894194ed47ad73857a8ead85b",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "[210.0.0-0,211.0.0-0)",
+            "define": "ISDK_SPECULAR_UI_LEGACY_NAMES"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+  "name": "com.meta.xr.sdk.interaction.physical",
+  "displayName": "Meta XR Interaction SDK Physical Interactions",
+  "version": "0.0.1",
+  "keywords": [
+    "Meta",
+    "Oculus",
+    "Interaction",
+    "SDK"
+  ],
+  "description": "Hand physics interactions for Meta Interaction SDK",
+  "dependencies": {
+    "com.meta.xr.sdk.interaction": "210.0.0",
+    "com.unity.inputsystem": "1.18.0",
+    "com.unity.xr.openxr": "1.16.1",
+    "com.unity.xr.core-utils": "2.5.3"
+  },
+  "author": {
+    "name": "Meta Platforms, Inc.",
+    "url": "https://developer.oculus.com/"
+  },
+  "documentationUrl": "https://developer.oculus.com/documentation/unity/unity-isdk-interaction-sdk-overview/",
+  "changelogUrl": "https://developer.oculus.com/downloads/package/meta-xr-interaction-sdk/",
+  "licensesUrl": "https://developers.meta.com/horizon/licenses/oculussdk/"
+}

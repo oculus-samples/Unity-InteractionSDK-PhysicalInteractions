@@ -1,0 +1,25 @@
+{
+    "name": "Meta.XR.Interaction",
+    "rootNamespace": "Meta.XR.Interaction",
+    "references": [
+        "Oculus.Interaction",
+        "Unity.InputSystem",
+        "Unity.XR.CoreUtils",
+        "UnityEngine.XR.LegacyInputHelpers"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.legacyinputhelpers",
+            "expression": "",
+            "define": "USE_LEGACY_INPUT_HELPERS"
+        }
+    ],
+    "noEngineReferences": false
+}
