@@ -1,0 +1,672 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2677721226213538360
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4358954634598133791}
+  - component: {fileID: 6299684023752991505}
+  - component: {fileID: 446204509065943674}
+  m_Layer: 0
+  m_Name: Hand Grab Key 1.3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4358954634598133791
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2677721226213538360}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0037060073, y: -0, z: -0, w: 0.99999315}
+  m_LocalPosition: {x: 0, y: 0.0902, z: -0.1205}
+  m_LocalScale: {x: 1.3, y: 1.3, z: 1.3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3850939000109231010}
+  m_LocalEulerAnglesHint: {x: -0.425, y: 0, z: 0}
+--- !u!114 &6299684023752991505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2677721226213538360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5fb12f66db8404789519b19946f02a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _externalHand: {fileID: 0}
+  _trackingSpace: {fileID: 3850939000109231010}
+  _handData:
+    _handedness: 0
+    _jointSpace: 1
+    _joints:
+    - _id: 0
+      _flags: 1
+      _pose:
+        position: {x: 0.000863, y: -0.001272, z: 0.047823}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 1
+      _flags: 1
+      _pose:
+        position: {x: 0, y: 0.09020001, z: -0.1205}
+        rotation: {x: -0.0037060073, y: 0, z: 0, w: 0.99999315}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 2
+      _flags: 1
+      _pose:
+        position: {x: 0.030218, y: -0.016084, z: 0.034498}
+        rotation: {x: -0.06665304, y: 0.3969201, z: -0.5750258, w: 0.71229}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 3
+      _flags: 1
+      _pose:
+        position: {x: -0.000001152053, y: -0.000004860463, z: 0.03251399}
+        rotation: {x: 0.41612878, y: -0.032201685, z: 0.09023996, w: 0.9042436}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 4
+      _flags: 1
+      _pose:
+        position: {x: -0.000001023574, y: -0.000001828242, z: 0.03379434}
+        rotation: {x: 0.24138692, y: 0.03986162, z: -0.08510468, w: 0.9658679}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 5
+      _flags: 1
+      _pose:
+        position: {x: -0.0006706798, y: 0.001025644, z: 0.02459195}
+        rotation: {x: -9.62965e-35, y: -2.775558e-17, z: -3.469447e-18, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 6
+      _flags: 1
+      _pose:
+        position: {x: 0.019819, y: -0.009505, z: 0.036448}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 7
+      _flags: 1
+      _pose:
+        position: {x: 0.003732, y: 0.002189, z: 0.059548}
+        rotation: {x: 0.23840408, y: 0.07303704, z: -0.047828194, w: 0.96723413}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 8
+      _flags: 1
+      _pose:
+        position: {x: 0.00000145847, y: -0.000001820559, z: 0.03792747}
+        rotation: {x: 0.621015, y: 0.010269754, z: 0.02448994, w: 0.78335047}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 9
+      _flags: 1
+      _pose:
+        position: {x: 0.0000009285007, y: 0.0000001593788, z: 0.02430516}
+        rotation: {x: 0.14289112, y: -0.023400338, z: 0.020062258, w: 0.98926014}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 10
+      _flags: 1
+      _pose:
+        position: {x: -0.0002949532, y: 0.001025431, z: 0.02236465}
+        rotation: {x: 0, y: 4.336809e-19, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 11
+      _flags: 1
+      _pose:
+        position: {x: 0.00361, y: -0.007648, z: 0.034286}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 12
+      _flags: 1
+      _pose:
+        position: {x: -0.001884, y: 0.005105, z: 0.061361}
+        rotation: {x: 0.1896454, y: -0.0117154, z: 0.009750124, w: 0.9817344}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 13
+      _flags: 1
+      _pose:
+        position: {x: -0.0000003311234, y: -0.0000008804644, z: 0.04292654}
+        rotation: {x: 0.6270163, y: 0.0038443797, z: 0.011857011, w: 0.77890694}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 14
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001703013, y: 0.0000005871987, z: 0.02754843}
+        rotation: {x: 0.0863764, y: 0.0028703962, z: 0.040397655, w: 0.9954411}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 15
+      _flags: 1
+      _pose:
+        position: {x: -0.0003095091, y: 0.001137151, z: 0.02496384}
+        rotation: {x: 2.775558e-17, y: 3.469447e-18, z: 6.938894e-18, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 16
+      _flags: 1
+      _pose:
+        position: {x: -0.014992, y: -0.006016, z: 0.034776}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 17
+      _flags: 1
+      _pose:
+        position: {x: -0.002473, y: -0.000513, z: 0.053918}
+        rotation: {x: 0.08123156, y: -0.08615339, z: 0.05587993, w: 0.9913912}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 18
+      _flags: 1
+      _pose:
+        position: {x: 0.0000005266108, y: 0.0000003652638, z: 0.03899503}
+        rotation: {x: 0.61945975, y: 0.020826604, z: 0.03441034, w: 0.7839977}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 19
+      _flags: 1
+      _pose:
+        position: {x: -0.000001039646, y: -0.0000005423256, z: 0.02657356}
+        rotation: {x: 0.2775039, y: 0.03073087, z: 0.0032371324, w: 0.9602279}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 20
+      _flags: 1
+      _pose:
+        position: {x: -0.0002563861, y: 0.001608112, z: 0.02432607}
+        rotation: {x: -0.00002942483, y: -2.775558e-17, z: -8.16703e-22, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 21
+      _flags: 1
+      _pose:
+        position: {x: -0.022999, y: -0.009419999, z: 0.034074}
+        rotation: {x: 0.01833355, y: -0.1403366, z: 0.2070356, w: 0.9680423}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 22
+      _flags: 1
+      _pose:
+        position: {x: 0.000002530307, y: 0.000001160611, z: 0.04565198}
+        rotation: {x: -0.06267676, y: -0.05101487, z: -0.09903726, w: 0.9917969}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 23
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001720091, y: -0.0000006646861, z: 0.03071994}
+        rotation: {x: 0.6950713, y: 0.003011742, z: 0.07233613, w: 0.71528786}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 24
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001354028, y: 0.0000006386686, z: 0.02031132}
+        rotation: {x: 0.22642156, y: 0.048294134, z: -0.0066055763, w: 0.9728113}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 25
+      _flags: 1
+      _pose:
+        position: {x: 0.0002463258, y: 0.001215198, z: 0.02192333}
+        rotation: {x: -2.775558e-17, y: 2.775558e-17, z: -1.387779e-17, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+  _supportedHandedness: 3
+  _mirrorPlaneNormal: {x: 1, y: 0, z: 0}
+  _fingersFreedom: 0100000001000000010000000100000001000000
+  _scoringModifier:
+    _positionRotationWeight: 0.8
+  _surface: {fileID: 446204509065943674}
+  _slideStrength: 0
+--- !u!114 &446204509065943674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2677721226213538360}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 11500000, guid: 5c84d2e6e3bc1cf43aae0cdca5d3153b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Meta.XR.Interaction::Meta.XR.Interaction.Grab.GrabSurfaces.CylinderGrabSurface
+  _data:
+    startPoint: {x: 0, y: 0.0902, z: 0}
+    endPoint: {x: 0, y: 0.091, z: 0}
+    arcOffset: 0
+    arcLength: 360
+  _relativeTo: {fileID: 3850939000109231010}
+--- !u!1 &5418881067614146882
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1907275059883607037}
+  - component: {fileID: 570476121323740604}
+  - component: {fileID: 1041787166401465415}
+  m_Layer: 0
+  m_Name: Hand Grab Key 0.8
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1907275059883607037
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5418881067614146882}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.07484128, y: -0, z: -0, w: 0.9971955}
+  m_LocalPosition: {x: 0, y: 0.0922, z: -0.0545}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3850939000109231010}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &570476121323740604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5418881067614146882}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5fb12f66db8404789519b19946f02a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _externalHand: {fileID: 0}
+  _trackingSpace: {fileID: 3850939000109231010}
+  _handData:
+    _handedness: 0
+    _jointSpace: 1
+    _joints:
+    - _id: 0
+      _flags: 1
+      _pose:
+        position: {x: 0.000863, y: -0.001272, z: 0.047823}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 1
+      _flags: 1
+      _pose:
+        position: {x: 0, y: 0.09220004, z: -0.054499984}
+        rotation: {x: 0.07484128, y: 0, z: 0, w: 0.9971955}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 2
+      _flags: 1
+      _pose:
+        position: {x: 0.030218, y: -0.016084, z: 0.034498}
+        rotation: {x: -0.06665305, y: 0.39692014, z: -0.57502586, w: 0.71229005}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 3
+      _flags: 1
+      _pose:
+        position: {x: -0.000001152053, y: -0.000004860463, z: 0.03251399}
+        rotation: {x: 0.11741634, y: -0.058428384, z: 0.075936526, w: 0.98845}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 4
+      _flags: 1
+      _pose:
+        position: {x: -0.000001023574, y: -0.000001828242, z: 0.03379434}
+        rotation: {x: 0.5451297, y: 0.009709088, z: -0.09347461, w: 0.83306825}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 5
+      _flags: 1
+      _pose:
+        position: {x: -0.0006706798, y: 0.001025644, z: 0.02459195}
+        rotation: {x: -9.62965e-35, y: -2.775558e-17, z: -3.469447e-18, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 6
+      _flags: 1
+      _pose:
+        position: {x: 0.019819, y: -0.009505, z: 0.036448}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 7
+      _flags: 1
+      _pose:
+        position: {x: 0.003732, y: 0.002189, z: 0.059548}
+        rotation: {x: 0.23840405, y: 0.073037036, z: -0.047828186, w: 0.967234}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 8
+      _flags: 1
+      _pose:
+        position: {x: 0.00000145847, y: -0.000001820559, z: 0.03792747}
+        rotation: {x: 0.5162483, y: 0.007068855, z: 0.025597958, w: 0.85602725}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 9
+      _flags: 1
+      _pose:
+        position: {x: 0.0000009285007, y: 0.0000001593788, z: 0.02430516}
+        rotation: {x: 0.14289087, y: -0.023400297, z: 0.020062223, w: 0.98925835}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 10
+      _flags: 1
+      _pose:
+        position: {x: -0.0002949532, y: 0.001025431, z: 0.02236465}
+        rotation: {x: 0, y: 4.336809e-19, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 11
+      _flags: 1
+      _pose:
+        position: {x: 0.00361, y: -0.007648, z: 0.034286}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 12
+      _flags: 1
+      _pose:
+        position: {x: -0.001884, y: 0.005105, z: 0.061361}
+        rotation: {x: 0.1896454, y: -0.0117154, z: 0.009750124, w: 0.9817344}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 13
+      _flags: 1
+      _pose:
+        position: {x: -0.0000003311234, y: -0.0000008804644, z: 0.04292654}
+        rotation: {x: 0.53697616, y: 0.002508741, z: 0.012209591, w: 0.8435055}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 14
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001703013, y: 0.0000005871987, z: 0.02754843}
+        rotation: {x: 0.18344867, y: 0.0068128775, z: 0.03992231, w: 0.98219514}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 15
+      _flags: 1
+      _pose:
+        position: {x: -0.0003095091, y: 0.001137151, z: 0.02496384}
+        rotation: {x: 2.775558e-17, y: 3.469447e-18, z: 6.938894e-18, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 16
+      _flags: 1
+      _pose:
+        position: {x: -0.014992, y: -0.006016, z: 0.034776}
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 17
+      _flags: 1
+      _pose:
+        position: {x: -0.002473, y: -0.000513, z: 0.053918}
+        rotation: {x: 0.08123156, y: -0.08615339, z: 0.05587993, w: 0.9913912}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 18
+      _flags: 1
+      _pose:
+        position: {x: 0.0000005266108, y: 0.0000003652638, z: 0.03899503}
+        rotation: {x: 0.57942885, y: 0.019077597, z: 0.03540994, w: 0.8140297}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 19
+      _flags: 1
+      _pose:
+        position: {x: -0.000001039646, y: -0.0000005423256, z: 0.02657356}
+        rotation: {x: 0.19287936, y: 0.030332513, z: 0.005899431, w: 0.9807356}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 20
+      _flags: 1
+      _pose:
+        position: {x: -0.0002563861, y: 0.001608112, z: 0.02432607}
+        rotation: {x: -0.00002942483, y: -2.775558e-17, z: -8.16703e-22, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 21
+      _flags: 1
+      _pose:
+        position: {x: -0.022999, y: -0.009419999, z: 0.034074}
+        rotation: {x: 0.01833355, y: -0.1403366, z: 0.2070356, w: 0.9680423}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 22
+      _flags: 1
+      _pose:
+        position: {x: 0.000002530307, y: 0.000001160611, z: 0.04565198}
+        rotation: {x: -0.06267675, y: -0.051014863, z: -0.099037245, w: 0.9917968}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 23
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001720091, y: -0.0000006646861, z: 0.03071994}
+        rotation: {x: 0.6120365, y: -0.0049758945, z: 0.072227724, w: 0.7875093}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 24
+      _flags: 1
+      _pose:
+        position: {x: 0.0000001354028, y: 0.0000006386686, z: 0.02031132}
+        rotation: {x: 0.2246804, y: 0.048306208, z: -0.0065192827, w: 0.9732159}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+    - _id: 25
+      _flags: 1
+      _pose:
+        position: {x: 0.0002463258, y: 0.001215198, z: 0.02192333}
+        rotation: {x: -2.775558e-17, y: 2.775558e-17, z: -1.387779e-17, w: 1}
+      _twist:
+        velocity: {x: 0, y: 0, z: 0}
+        angularVelocity: {x: 0, y: 0, z: 0}
+      _radius: 0
+  _supportedHandedness: 3
+  _mirrorPlaneNormal: {x: 1, y: 0, z: 0}
+  _fingersFreedom: 0100000001000000010000000100000001000000
+  _scoringModifier:
+    _positionRotationWeight: 0.8
+  _surface: {fileID: 1041787166401465415}
+  _slideStrength: 0
+--- !u!114 &1041787166401465415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5418881067614146882}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 11500000, guid: 5c84d2e6e3bc1cf43aae0cdca5d3153b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Meta.XR.Interaction::Meta.XR.Interaction.Grab.GrabSurfaces.CylinderGrabSurface
+  _data:
+    startPoint: {x: 0, y: 0.0922, z: 0}
+    endPoint: {x: 0, y: 0.091, z: 0}
+    arcOffset: 0
+    arcLength: 360
+  _relativeTo: {fileID: 3850939000109231010}
+--- !u!1 &7058242555011008688
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3850939000109231010}
+  - component: {fileID: 8028099487973221158}
+  m_Layer: 4
+  m_Name: Mug HandGrabPose Top
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3850939000109231010
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7058242555011008688}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4358954634598133791}
+  - {fileID: 1907275059883607037}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8028099487973221158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7058242555011008688}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29412056d219d14488ff8bf266d741d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _trackingSpace: {fileID: 0}
+  _handGrabPoses:
+  - {fileID: 6299684023752991505}
+  - {fileID: 570476121323740604}

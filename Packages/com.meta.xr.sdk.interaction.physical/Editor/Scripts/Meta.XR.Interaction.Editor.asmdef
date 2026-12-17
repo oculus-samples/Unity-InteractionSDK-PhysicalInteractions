@@ -1,0 +1,22 @@
+{
+    "name": "Meta.XR.Interaction.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:48af58ae5328ff048acacd924604a804",
+        "GUID:2a230cb87a1d3ba4a98bdc0ddae76e6c",
+        "GUID:4d08388f23e18bd44abc92e198ab9192",
+        "GUID:dc960734dc080426fa6612f1c5fe95f3",
+        "GUID:ef22c252310d3b74f8e95e26a7650bd4"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,1 @@
+This folder contains asmrefs that add AssemblyInfos to ISDK package assemblies, without modifying the ISDK assemblies themselves. This allows the containing package to reference internal ISDK members, without modifying ISDK.

@@ -1,0 +1,383 @@
+{
+    "version": 1,
+    "name": "PinchInputActions",
+    "maps": [
+        {
+            "name": "LeftHand",
+            "id": "d0f8d801-45cd-4805-a660-5c9618dcaf56",
+            "actions": [
+                {
+                    "name": "aimFlags",
+                    "type": "Value",
+                    "id": "e5db8871-0216-4475-92b6-2b3b88f58165",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "indexPinch",
+                    "type": "Button",
+                    "id": "d043fad6-dbf9-45c3-a022-8ffb06922da2",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "middlePinch",
+                    "type": "Button",
+                    "id": "0776e8b7-7a7e-41e8-af3b-7f9283b52141",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ringPinch",
+                    "type": "Button",
+                    "id": "824ba9e5-13f3-4eb8-b5e2-ac4665b1a624",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "pinkyPinch",
+                    "type": "Button",
+                    "id": "a7962bce-a410-4dc8-9c56-2a71228cdf91",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "indexPinchStrength",
+                    "type": "Value",
+                    "id": "696183fe-1995-4ee4-9ab5-3b77a1d2e855",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "middlePinchStrength",
+                    "type": "Value",
+                    "id": "c90b890c-2626-4907-82ee-6e06ff92bf1f",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "ringPinchStrength",
+                    "type": "Value",
+                    "id": "2873fcbd-c399-4fb7-8919-a4400a4fcd0c",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "pinkyPinchStrength",
+                    "type": "Value",
+                    "id": "1e9318c5-87e9-4a3c-a30e-9f72572cfd29",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ac212dfc-d3f1-4b02-a201-44eb108423d2",
+                    "path": "<MetaAimHand>{LeftHand}/aimFlags",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "aimFlags",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6096b299-8c1e-407c-babe-192e96dc23c3",
+                    "path": "<MetaAimHand>{LeftHand}/indexPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a79d0782-68ac-445a-a878-f700c174c855",
+                    "path": "<MetaAimHand>{LeftHand}/middlePressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "middlePinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ab333fe5-d5ef-435a-8d59-3782771775be",
+                    "path": "<MetaAimHand>{LeftHand}/ringPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ringPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7f28a16d-f168-4407-aede-63c05e1b9d41",
+                    "path": "<MetaAimHand>{LeftHand}/littlePressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pinkyPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a4cd12ae-ea12-4c52-8947-231bfb0fbe44",
+                    "path": "<MetaAimHand>{LeftHand}/pinchStrengthIndex",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a0fa60da-2fa0-4efd-af79-2b4a566e5ca0",
+                    "path": "<MetaAimHand>{LeftHand}/pinchStrengthMiddle",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "middlePinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b245ff19-a057-4fa3-b6bb-0bdbf7311b1c",
+                    "path": "<MetaAimHand>{LeftHand}/pinchStrengthRing",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ringPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "97bd9478-9063-4205-a915-b02f897a23e7",
+                    "path": "<MetaAimHand>{LeftHand}/pinchStrengthLittle",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pinkyPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "RightHand",
+            "id": "e1520268-8f86-43fc-aad8-bab9f9b983e3",
+            "actions": [
+                {
+                    "name": "aimFlags",
+                    "type": "Value",
+                    "id": "9e5a073c-eb6d-4a27-af38-dccc094f7291",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "indexPinch",
+                    "type": "Button",
+                    "id": "c66e0abe-854b-48bb-8daf-245850e587ae",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "middlePinch",
+                    "type": "Button",
+                    "id": "084c4d25-5c78-4e6f-bd9a-65c88bcb1119",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ringPinch",
+                    "type": "Button",
+                    "id": "e507f0d2-e82f-49c4-bf7c-ac8c53e606d4",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "pinkyPinch",
+                    "type": "Button",
+                    "id": "abfead77-3f56-48c4-8a99-9c2fd8874687",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "indexPinchStrength",
+                    "type": "Value",
+                    "id": "c1016ecc-9411-4e6d-84e6-5683bba81c20",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "middlePinchStrength",
+                    "type": "Value",
+                    "id": "9968d832-571c-49bb-b8af-0db730268a31",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "ringPinchStrength",
+                    "type": "Value",
+                    "id": "a5e42bdb-b2cd-4950-9391-1573304fa75d",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "pinkyPinchStrength",
+                    "type": "Value",
+                    "id": "4433d56e-92e7-48c9-8ea1-a5333b611a38",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "d54ec8b3-83a7-437c-8151-cc193e55a07f",
+                    "path": "<MetaAimHand>{RightHand}/aimFlags",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "aimFlags",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b300226d-491c-4949-8617-e73b7dfd88a6",
+                    "path": "<MetaAimHand>{RightHand}/indexPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "315b9808-39cc-4fc4-87dd-64d819704234",
+                    "path": "<MetaAimHand>{RightHand}/middlePressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "middlePinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "492784c9-7f90-4caf-9d69-ceca3516548b",
+                    "path": "<MetaAimHand>{RightHand}/ringPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ringPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "894568a9-0a2b-4e3b-8198-79f5f9c279ca",
+                    "path": "<MetaAimHand>{RightHand}/littlePressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pinkyPinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "57049928-c328-4a6a-a366-09e9132cdefb",
+                    "path": "<MetaAimHand>{RightHand}/pinchStrengthIndex",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0a0b7a3b-1c33-4d99-9b7e-73dbf188b2c5",
+                    "path": "<MetaAimHand>{RightHand}/pinchStrengthMiddle",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "middlePinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5345f23b-ea9e-4230-86cf-376cf109b579",
+                    "path": "<MetaAimHand>{RightHand}/pinchStrengthRing",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ringPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d463ea55-846e-4535-8731-7363ac53f0c5",
+                    "path": "<MetaAimHand>{RightHand}/pinchStrengthLittle",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pinkyPinchStrength",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
